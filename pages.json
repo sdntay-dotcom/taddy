@@ -1,12 +1,12 @@
 [
   {
     "_guide": {
-      "title": "Write the page title here",
+      "title": "WELCOME TO WORLD TEDDY",
       "text": "Write the page text here and use \\n for a new line. With a photo, keep it to 5 short lines.",
       "image": "A photo uploaded next to index.html, such as ./1.jpg, or leave it \"\""
     },
-    "title": "First page title",
-    "text": "This is the first line\nand this is the second line",
+    "title": "PART 1 (teddy)",
+    "text": "who is teddy\teddy It's my secret",
     "image": "./1.jpg"
   },
   {
